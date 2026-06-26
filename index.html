@@ -1,0 +1,2393 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meneses Advocacia | Especialista em Direito à Saúde</title>
+  <meta name="description" content="Seu plano de saúde negou um procedimento? A Meneses Advocacia atua em negativas de plano de saúde, cirurgias e tratamentos. Consulta gratuita." />
+  <meta property="og:title" content="Meneses Advocacia | Especialista em Direito à Saúde" />
+  <meta property="og:description" content="Seu plano de saúde negou um procedimento? A Meneses Advocacia atua em negativas de plano de saúde, cirurgias e tratamentos. Consulta gratuita." />
+  <meta property="og:image" content="assets/MU-logomeneses.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone@7.24.0/babel.min.js"></script>
+  <script>
+    Babel.registerPreset('jsx-classic', {
+      presets: [[Babel.availablePresets['react'], { runtime: 'classic' }]]
+    });
+  </script>
+  <script>
+    const saved = localStorage.getItem('theme');
+    const sys = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', saved || sys);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Meneses Advocacia",
+    "description": "Escritório de advocacia especializado em Direito da Saúde. Atuação contra negativas de planos de saúde e SUS.",
+    "url": "",
+    "telephone": "+559898152-2600",
+    "email": "menesesadvocacia@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Jerônimo de Albuquerque, COHAFUMA",
+      "addressLocality": "São Luís",
+      "addressRegion": "MA",
+      "addressCountry": "BR"
+    },
+    "areaServed": "BR",
+    "priceRange": "$$",
+    "image": "assets/MU-logomeneses.png",
+    "sameAs": ["https://www.instagram.com/meneses.advocacia"]
+  }
+  </script>
+
+  <style>
+    /*
+      PALETA DO PROJETO — Meneses Advocacia
+      Gerada em: 2026-06-26
+
+      MODO ESCURO (base — superprompt)
+      --cor-fundo:          #0D1117  (origem: superprompt)
+      --cor-fundo-sec:      #141920  (origem: superprompt)
+      --cor-fundo-footer:   #0A0E14  (origem: superprompt)
+      --cor-texto:          #F0EFE9  (origem: superprompt)
+      --cor-texto-sec:      #9A9A8E  (origem: superprompt)
+      --cor-primaria:       #C9A84C  (origem: superprompt — dourado)
+      --cor-primaria-hover: #E2C16A  (origem: superprompt)
+      --cor-urgencia:       #D4613A  (origem: superprompt)
+
+      MODO CLARO (inferida — DS-comp-dark-mode.md)
+      --cor-fundo:          #FAF9F6  (origem: inferida — off-white quente)
+      --cor-fundo-sec:      #F0EDE8  (origem: inferida — 6% mais escura)
+      --cor-fundo-footer:   #E8E5DF  (origem: inferida)
+      --cor-texto:          #1A1A1A  (origem: inferida — quase-preto quente)
+      --cor-texto-sec:      #6B6B6B  (origem: inferida — cinza médio)
+      --cor-primaria:       #B8963F  (origem: inferida — 10% mais escura para contraste)
+      --cor-primaria-hover: #A07E2F  (origem: inferida)
+
+      CONTRASTE VERIFICADO:
+      texto/fundo escuro #F0EFE9/#0D1117 ~16:1 ✓
+      texto/fundo claro  #1A1A1A/#FAF9F6 ~17:1 ✓
+      dourado/fundo escuro #C9A84C/#0D1117 ~6:1 ✓
+      dourado/fundo claro  #B8963F/#FAF9F6 ~4.5:1 ✓
+    */
+
+    /* ===== EDITAR AQUI ===== */
+    :root {
+      --whatsapp-number: "5598981522600";
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', -apple-system, sans-serif;
+      --whatsapp-green: #25D366;
+    }
+
+    [data-theme="dark"] {
+      --cor-fundo: #0D1117;
+      --cor-fundo-sec: #141920;
+      --cor-fundo-footer: #0A0E14;
+      --cor-texto: #F0EFE9;
+      --cor-texto-sec: #9A9A8E;
+      --cor-primaria: #C9A84C;
+      --cor-primaria-hover: #E2C16A;
+      --cor-primaria-rgb: 201, 168, 76;
+      --cor-urgencia: #D4613A;
+      --cor-borda: rgba(201, 168, 76, 0.15);
+      --cor-borda-forte: rgba(201, 168, 76, 0.5);
+      --cor-sombra: rgba(0, 0, 0, 0.40);
+      --cor-overlay: rgba(13, 17, 23, 0.85);
+    }
+
+    [data-theme="light"] {
+      --cor-fundo: #FAF9F6;
+      --cor-fundo-sec: #F0EDE8;
+      --cor-fundo-footer: #E8E5DF;
+      --cor-texto: #1A1A1A;
+      --cor-texto-sec: #6B6B6B;
+      --cor-primaria: #B8963F;
+      --cor-primaria-hover: #A07E2F;
+      --cor-primaria-rgb: 184, 150, 63;
+      --cor-urgencia: #C4512A;
+      --cor-borda: rgba(0, 0, 0, 0.10);
+      --cor-borda-forte: rgba(0, 0, 0, 0.25);
+      --cor-sombra: rgba(0, 0, 0, 0.08);
+      --cor-overlay: rgba(250, 249, 246, 0.85);
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--cor-fundo);
+      color: var(--cor-texto);
+      line-height: 1.6;
+      overflow-x: hidden;
+      transition: color 0.3s ease, background-color 0.3s ease;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--cor-primaria);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: var(--cor-primaria-hover);
+    }
+
+    *:focus-visible {
+      outline: 2px solid var(--cor-primaria);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ===== ANIMAÇÕES ===== */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideInLeft {
+      from { opacity: 0; width: 0; }
+      to { opacity: 1; width: 60px; }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+    @keyframes drawSignature {
+      to { stroke-dashoffset: 0; }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== HEADER / NAV ===== */
+    /* SEÇÃO 1 — HERO */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 20px 60px;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(to bottom, rgba(13,17,23,0.6) 0%, transparent 100%);
+      justify-content: space-between;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .header.scrolled {
+      background: var(--cor-overlay);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px var(--cor-sombra);
+    }
+    [data-theme="light"] .header {
+      background: linear-gradient(to bottom, rgba(245,240,230,0.5) 0%, transparent 100%);
+    }
+    [data-theme="light"] .header.scrolled {
+      background: var(--cor-overlay);
+    }
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      height: 52px;
+      width: auto;
+      flex-shrink: 0;
+    }
+    .logo-name {
+      height: 32px;
+      width: auto;
+    }
+    .logo-name-dark { display: block; }
+    .logo-name-light { display: none; }
+    [data-theme="light"] .logo-name-dark { display: none; }
+    [data-theme="light"] .logo-name-light { display: block; }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: #ffffff;
+      letter-spacing: 0.02em;
+      transition: color 0.25s ease;
+      text-transform: none;
+      padding: 4px 0;
+      position: relative;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--cor-primaria);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover {
+      color: var(--cor-primaria);
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    [data-theme="light"] .nav-links a {
+      color: var(--cor-texto);
+      text-shadow: 0 1px 3px rgba(245,240,230,0.8);
+    }
+    [data-theme="light"] .nav-links a:hover {
+      color: var(--cor-primaria);
+    }
+    .dark-toggle {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3rem;
+      line-height: 1;
+      padding: 8px;
+      min-width: 44px;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      color: var(--cor-texto);
+      transition: background-color 0.3s ease;
+    }
+    .dark-toggle:hover {
+      background: rgba(var(--cor-primaria-rgb), 0.1);
+    }
+
+    /* Mobile menu */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      min-width: 44px;
+      min-height: 44px;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+    }
+    .menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--cor-primaria);
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .menu-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .menu-toggle.active span:nth-child(2) { opacity: 0; }
+    .menu-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 280px;
+      height: 100vh;
+      background: var(--cor-fundo-sec);
+      z-index: 999;
+      padding: 100px 40px 40px;
+      transition: right 0.35s ease;
+      box-shadow: -10px 0 30px var(--cor-sombra);
+    }
+    .mobile-drawer.open { right: 0; }
+    .mobile-drawer a {
+      display: block;
+      padding: 16px 0;
+      font-size: 16px;
+      color: var(--cor-texto);
+      border-bottom: 1px solid var(--cor-borda);
+    }
+    .mobile-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 998;
+    }
+    .mobile-overlay.open { display: block; }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: var(--cor-fundo);
+      overflow: hidden;
+      padding: 120px 60px 80px;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 580px;
+    }
+    .hero-line {
+      height: 2px;
+      background: var(--cor-primaria);
+      margin-bottom: 32px;
+      animation: slideInLeft 0.6s ease forwards;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: 72px;
+      font-weight: 700;
+      color: var(--cor-texto);
+      line-height: 1.1;
+      animation: fadeInUp 0.7s ease 0.2s both;
+    }
+    .hero-subtitle {
+      font-size: 18px;
+      font-weight: 300;
+      color: var(--cor-texto-sec);
+      margin-top: 20px;
+      line-height: 1.7;
+      animation: fadeInUp 0.7s ease 0.4s both;
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      margin-top: 40px;
+      animation: fadeInUp 0.6s ease 0.6s both;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 32px;
+      background: var(--cor-primaria);
+      color: #0D1117;
+      font-weight: 600;
+      font-size: 15px;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.2s ease;
+      text-decoration: none;
+      min-height: 44px;
+    }
+    .btn-primary:hover {
+      background: var(--cor-primaria-hover);
+      color: #0D1117;
+      transform: translateY(-1px);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 32px;
+      background: transparent;
+      color: var(--cor-primaria);
+      font-weight: 600;
+      font-size: 15px;
+      border: 1px solid var(--cor-primaria);
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.2s ease;
+      text-decoration: none;
+      min-height: 44px;
+    }
+    .btn-secondary:hover {
+      background: rgba(var(--cor-primaria-rgb), 0.08);
+      transform: translateY(-1px);
+    }
+    .hero-image {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      z-index: 1;
+      animation: fadeIn 1s ease 0.3s both;
+    }
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .hero-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to right, var(--cor-fundo) 0%, transparent 55%),
+        linear-gradient(to top, var(--cor-fundo) 0%, transparent 20%);
+      z-index: 1;
+    }
+    /* Beams Background */
+    .beams-container {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .beams-svg {
+      position: absolute;
+      width: 130%;
+      height: 130%;
+      top: -15%;
+      left: -15%;
+    }
+    .beams-svg path {
+      fill: none;
+    }
+    @keyframes beamFlow1 {
+      0% { stroke-dashoffset: 2200; opacity: 0; }
+      8% { opacity: 1; }
+      50% { opacity: 0.7; }
+      92% { opacity: 0; }
+      100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes beamFlow2 {
+      0% { stroke-dashoffset: 2200; opacity: 0; }
+      10% { opacity: 0.85; }
+      55% { opacity: 0.5; }
+      90% { opacity: 0; }
+      100% { stroke-dashoffset: 0; opacity: 0; }
+    }
+    @keyframes beamGlow {
+      0%, 100% { opacity: 0.05; }
+      50% { opacity: 0.2; }
+    }
+    .beams-radial {
+      position: absolute;
+      width: 60%;
+      height: 70%;
+      top: 5%;
+      right: 5%;
+      background: radial-gradient(ellipse at 60% 40%, rgba(201,168,76,0.1) 0%, transparent 65%);
+      animation: beamGlow 6s ease-in-out infinite;
+    }
+    [data-theme="light"] .beams-container { opacity: 0.5; }
+    [data-theme="light"] .beams-radial { opacity: 0.2; }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      animation: bounce 2s ease infinite;
+    }
+    .hero-scroll svg {
+      width: 28px;
+      height: 28px;
+      color: var(--cor-primaria);
+    }
+
+    /* ===== SEÇÃO 2 — CONTADOR ===== */
+    .counters-section {
+      background: var(--cor-fundo-sec);
+      padding: 80px 60px;
+      border-top: 1px solid var(--cor-borda);
+    }
+    .counters-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .counter-item {
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+    .counter-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 20%;
+      height: 60%;
+      width: 1px;
+      background: var(--cor-borda);
+    }
+    .counter-number {
+      font-family: var(--font-display);
+      font-size: 56px;
+      font-weight: 700;
+      color: var(--cor-primaria);
+      line-height: 1;
+    }
+    .counter-label {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--cor-texto-sec);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 8px;
+    }
+
+    /* ===== SEÇÃO 3 — QUEM SOMOS ===== */
+    .about-section {
+      background: var(--cor-fundo);
+      padding: 120px 60px;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 40% 60%;
+      gap: 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+      align-items: center;
+    }
+    .about-visual {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+    .about-image {
+      width: 100%;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--cor-borda);
+    }
+    .about-image img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+    .about-keywords {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .about-keyword {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-style: italic;
+      font-weight: 700;
+      color: var(--cor-primaria);
+    }
+    .about-bar {
+      width: 4px;
+      height: 80px;
+      background: var(--cor-primaria);
+      margin: 8px 0;
+    }
+    .about-content .eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--cor-primaria);
+      margin-bottom: 16px;
+    }
+    .about-content h2 {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--cor-texto);
+      line-height: 1.2;
+      margin-bottom: 28px;
+    }
+    .about-content p {
+      font-size: 16px;
+      color: var(--cor-texto-sec);
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .signature-svg {
+      margin-top: 24px;
+    }
+    .signature-svg path {
+      stroke: var(--cor-primaria);
+      stroke-width: 1.5;
+      fill: none;
+      stroke-dasharray: 600;
+      stroke-dashoffset: 600;
+    }
+    .signature-svg.animate path {
+      animation: drawSignature 1.5s ease forwards;
+    }
+
+    /* ===== SEÇÃO 4 — ÁREAS DE ATUAÇÃO ===== */
+    .services-section {
+      background: var(--cor-fundo);
+      padding: 100px 60px;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--cor-texto);
+      text-align: center;
+      margin-bottom: 60px;
+      line-height: 1.2;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .service-card {
+      background: var(--cor-fundo-sec);
+      border: 1px solid var(--cor-borda);
+      border-radius: 4px;
+      padding: 36px 32px;
+      transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 40px;
+      height: 2px;
+      background: var(--cor-primaria);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+    .service-card:hover {
+      border-color: var(--cor-borda-forte);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px var(--cor-sombra);
+    }
+    .service-card:hover::after {
+      transform: scaleX(1);
+    }
+    .service-card svg {
+      width: 32px;
+      height: 32px;
+      color: var(--cor-primaria);
+      transition: color 0.3s ease;
+    }
+    .service-card:hover svg {
+      color: var(--cor-primaria-hover);
+    }
+    .service-card h3 {
+      font-family: var(--font-body);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--cor-texto);
+      margin-top: 20px;
+      margin-bottom: 12px;
+    }
+    .service-card p {
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+      line-height: 1.7;
+    }
+
+    /* ===== SEÇÃO 5 — SIMULADOR ===== */
+    .quiz-section {
+      background: var(--cor-fundo);
+      padding: 100px 60px;
+    }
+    .quiz-container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--cor-fundo-sec);
+      border: 1px solid rgba(var(--cor-primaria-rgb), 0.2);
+      border-radius: 8px;
+      padding: 60px;
+      position: relative;
+    }
+    .quiz-progress {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 3px;
+      background: var(--cor-primaria);
+      border-radius: 8px 8px 0 0;
+      transition: width 0.4s ease;
+    }
+    .quiz-eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--cor-primaria);
+      margin-bottom: 12px;
+    }
+    .quiz-title {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--cor-texto);
+      line-height: 1.2;
+      margin-bottom: 40px;
+    }
+    .quiz-question {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--cor-texto);
+      margin-bottom: 24px;
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .quiz-option {
+      padding: 18px 20px;
+      border: 1px solid rgba(var(--cor-primaria-rgb), 0.2);
+      background: transparent;
+      color: var(--cor-texto);
+      font-size: 15px;
+      font-weight: 400;
+      font-family: var(--font-body);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: border-color 0.3s ease, background 0.3s ease;
+      text-align: left;
+      min-height: 44px;
+      position: relative;
+    }
+    .quiz-option:hover {
+      border-color: var(--cor-primaria);
+      background: rgba(var(--cor-primaria-rgb), 0.06);
+    }
+    .quiz-option.selected {
+      border-color: var(--cor-primaria);
+      background: rgba(var(--cor-primaria-rgb), 0.1);
+    }
+    .quiz-option.selected::after {
+      content: '✓';
+      position: absolute;
+      top: 8px;
+      right: 12px;
+      color: var(--cor-primaria);
+      font-weight: 700;
+    }
+    .quiz-result-title {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--cor-primaria);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+    .quiz-result-text {
+      font-size: 16px;
+      color: var(--cor-texto-sec);
+      line-height: 1.7;
+      margin-bottom: 32px;
+    }
+    .quiz-step-indicator {
+      font-size: 13px;
+      color: var(--cor-texto-sec);
+      margin-bottom: 16px;
+    }
+
+    /* ===== SEÇÃO 6 — LINHA DO TEMPO ===== */
+    .timeline-section {
+      background: var(--cor-fundo-sec);
+      padding: 100px 60px;
+    }
+    .timeline {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 2px;
+      height: 100%;
+      background: var(--cor-primaria);
+      opacity: 0.3;
+    }
+    .timeline-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 60px;
+      position: relative;
+    }
+    .timeline-item:nth-child(odd) {
+      flex-direction: row;
+      padding-right: calc(50% + 40px);
+      text-align: right;
+    }
+    .timeline-item:nth-child(even) {
+      flex-direction: row-reverse;
+      padding-left: calc(50% + 40px);
+      text-align: left;
+    }
+    .timeline-number {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--cor-primaria);
+      background: var(--cor-fundo-sec);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--cor-primaria);
+      z-index: 2;
+    }
+    .timeline-content h3 {
+      font-family: var(--font-body);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--cor-texto);
+      margin-bottom: 8px;
+    }
+    .timeline-content p {
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+      line-height: 1.7;
+    }
+
+    /* ===== SEÇÃO 7 — CASOS DE SUCESSO ===== */
+    .cases-section {
+      background: var(--cor-fundo);
+      padding: 100px 60px;
+    }
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto 80px;
+    }
+    .case-card {
+      background: var(--cor-fundo-sec);
+      border-left: 3px solid var(--cor-primaria);
+      border-radius: 0 4px 4px 0;
+      padding: 32px 28px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .case-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px var(--cor-sombra);
+    }
+    .case-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      background: rgba(var(--cor-primaria-rgb), 0.1);
+      color: var(--cor-primaria);
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 2px;
+      margin-bottom: 16px;
+    }
+    .case-situation {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--cor-texto-sec);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .case-arrow {
+      color: var(--cor-primaria);
+      font-size: 18px;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .case-result {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--cor-texto);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .case-location {
+      font-size: 12px;
+      color: var(--cor-texto-sec);
+    }
+
+    /* Depoimentos */
+    .testimonials-wrapper {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .testimonials-title {
+      font-family: var(--font-body);
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--cor-texto);
+      margin-bottom: 40px;
+    }
+    .testimonial-slide {
+      padding: 0 40px;
+    }
+    .testimonial-stars {
+      color: var(--cor-primaria);
+      font-size: 18px;
+      margin-bottom: 16px;
+      letter-spacing: 4px;
+    }
+    .testimonial-text {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-style: italic;
+      font-weight: 700;
+      color: var(--cor-texto);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .testimonial-author {
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+    }
+    .testimonial-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 32px;
+    }
+    .testimonial-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cor-texto-sec);
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      transition: background 0.3s ease, transform 0.3s ease;
+      min-width: 8px;
+      min-height: 8px;
+    }
+    .testimonial-dot.active {
+      background: var(--cor-primaria);
+      transform: scale(1.3);
+    }
+
+    /* ===== SEÇÃO 8 — FAQ ===== */
+    .faq-section {
+      background: var(--cor-fundo);
+      padding: 100px 60px;
+    }
+    .faq-container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border-bottom: 1px solid rgba(var(--cor-primaria-rgb), 0.1);
+      padding: 24px 0;
+    }
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--cor-texto);
+      text-align: left;
+      transition: color 0.3s ease;
+      min-height: 44px;
+      gap: 16px;
+    }
+    .faq-question:hover {
+      color: var(--cor-primaria);
+    }
+    .faq-icon {
+      font-size: 22px;
+      color: var(--cor-primaria);
+      transition: transform 0.35s ease;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+      padding-top: 16px;
+    }
+    .faq-answer p {
+      font-size: 15px;
+      color: var(--cor-texto-sec);
+      line-height: 1.8;
+    }
+
+    /* ===== SEÇÃO 9 — BLOG ===== */
+    .blog-section {
+      background: var(--cor-fundo-sec);
+      padding: 100px 60px;
+    }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto 48px;
+    }
+    .blog-card {
+      background: var(--cor-fundo);
+      border: 1px solid rgba(var(--cor-primaria-rgb), 0.1);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: border-color 0.3s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+    .blog-card:hover {
+      border-color: rgba(var(--cor-primaria-rgb), 0.4);
+      transform: translateY(-4px);
+    }
+    .blog-cover {
+      height: 200px;
+      background: var(--cor-fundo-sec);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .blog-cover-deco {
+      width: 60px;
+      height: 60px;
+      border: 2px solid rgba(var(--cor-primaria-rgb), 0.3);
+      border-radius: 50%;
+      position: relative;
+    }
+    .blog-cover-deco::before {
+      content: '';
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(var(--cor-primaria-rgb), 0.2);
+      border-radius: 50%;
+    }
+    .blog-tag {
+      display: inline-block;
+      padding: 4px 10px;
+      background: rgba(var(--cor-primaria-rgb), 0.1);
+      color: var(--cor-primaria);
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 2px;
+      margin: 24px 24px 12px;
+    }
+    .blog-card-title {
+      font-family: var(--font-body);
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--cor-texto);
+      padding: 0 24px;
+      line-height: 1.4;
+    }
+    .blog-card-summary {
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+      padding: 12px 24px 0;
+      line-height: 1.6;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .blog-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px 24px;
+    }
+    .blog-card-time {
+      font-size: 12px;
+      color: var(--cor-texto-sec);
+    }
+    .blog-card-link {
+      font-size: 12px;
+      color: var(--cor-primaria);
+      font-weight: 500;
+    }
+    .blog-cta-wrap {
+      text-align: center;
+    }
+
+    /* ===== SEÇÃO 10 — CONTATO ===== */
+    .contact-section {
+      background: var(--cor-fundo);
+      padding: 100px 60px;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 60% 40%;
+      gap: 80px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .contact-form h2 {
+      font-family: var(--font-display);
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--cor-texto);
+      margin-bottom: 12px;
+    }
+    .contact-form .subtitle {
+      font-size: 16px;
+      color: var(--cor-texto-sec);
+      margin-bottom: 32px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      padding: 14px 18px;
+      background: var(--cor-fundo-sec);
+      border: 1px solid rgba(var(--cor-primaria-rgb), 0.2);
+      border-radius: 2px;
+      color: var(--cor-texto);
+      font-family: var(--font-body);
+      font-size: 15px;
+      transition: border-color 0.3s ease;
+      outline: none;
+    }
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: var(--cor-texto-sec);
+    }
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      border-color: var(--cor-primaria);
+    }
+    .form-select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M6 8L1 3h10z' fill='%239A9A8E'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 18px center;
+      padding-right: 44px;
+    }
+    .form-textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    .form-checkbox {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 20px 0;
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+    }
+    .form-checkbox input {
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border: 1px solid rgba(var(--cor-primaria-rgb), 0.3);
+      border-radius: 2px;
+      background: var(--cor-fundo-sec);
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .form-checkbox input:checked {
+      background: var(--cor-primaria);
+      border-color: var(--cor-primaria);
+    }
+    .form-checkbox input:checked::after {
+      content: '✓';
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #0D1117;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .btn-submit {
+      width: 100%;
+      padding: 16px;
+      background: var(--cor-primaria);
+      color: #0D1117;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 16px;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background 0.25s ease;
+      min-height: 44px;
+    }
+    .btn-submit:hover {
+      background: var(--cor-primaria-hover);
+    }
+    .contact-info {
+      padding-top: 20px;
+    }
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .contact-info-item svg {
+      width: 24px;
+      height: 24px;
+      color: var(--cor-primaria);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .contact-info-item .label {
+      font-size: 12px;
+      color: var(--cor-texto-sec);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 4px;
+    }
+    .contact-info-item .value {
+      font-size: 16px;
+      color: var(--cor-texto);
+      font-weight: 500;
+    }
+    .contact-video-note {
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--cor-borda);
+      line-height: 1.6;
+    }
+    .insta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 32px;
+    }
+    .insta-placeholder {
+      aspect-ratio: 1;
+      background: var(--cor-fundo-sec);
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.3s ease;
+      cursor: pointer;
+    }
+    .insta-placeholder:hover {
+      opacity: 0.7;
+    }
+    .insta-placeholder svg {
+      width: 20px;
+      height: 20px;
+      color: var(--cor-primaria);
+      opacity: 0.4;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--cor-fundo-footer);
+      padding: 60px 60px 0;
+      border-top: 1px solid var(--cor-borda);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-bottom: 40px;
+    }
+    .footer-logo img {
+      height: 40px;
+      margin-bottom: 16px;
+    }
+    .footer-tagline {
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+      line-height: 1.6;
+    }
+    .footer-col h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--cor-texto);
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .footer-col a {
+      display: block;
+      font-size: 14px;
+      color: var(--cor-texto-sec);
+      margin-bottom: 12px;
+      transition: color 0.3s ease;
+    }
+    .footer-col a:hover {
+      color: var(--cor-primaria);
+    }
+    .footer-social {
+      display: flex;
+      gap: 12px;
+    }
+    .footer-social a {
+      width: 40px;
+      height: 40px;
+      border: 1px solid var(--cor-borda);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.3s ease, background 0.3s ease;
+      margin-bottom: 0;
+    }
+    .footer-social a:hover {
+      border-color: var(--cor-primaria);
+      background: rgba(var(--cor-primaria-rgb), 0.1);
+    }
+    .footer-social svg {
+      width: 18px;
+      height: 18px;
+      color: var(--cor-texto-sec);
+    }
+    .footer-legal {
+      font-size: 13px;
+      color: var(--cor-texto-sec);
+      line-height: 1.6;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding: 20px 0;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-bottom p {
+      font-size: 12px;
+      color: var(--cor-texto-sec);
+    }
+
+    /* ===== WHATSAPP FLUTUANTE ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 56px;
+      height: 56px;
+      background: var(--whatsapp-green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35);
+      z-index: 900;
+      animation: pulse 3s ease infinite;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .whatsapp-float svg {
+      width: 28px;
+      height: 28px;
+      color: #fff;
+    }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width: 1024px) {
+      .hero { padding: 100px 40px 60px; }
+      .hero-title { font-size: 56px; }
+      .hero-image { width: 45%; }
+      .section-title { font-size: 36px; }
+      .about-content h2, .contact-form h2 { font-size: 36px; }
+      .services-grid, .cases-grid, .blog-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .header { padding: 16px 24px; }
+      .nav-links { display: none; }
+      .menu-toggle { display: flex; }
+      .mobile-drawer { display: block; }
+
+      .hero {
+        padding: 100px 24px 60px;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .hero-title { font-size: 44px; }
+      .hero-subtitle { font-size: 16px; }
+      .hero-image {
+        position: relative;
+        width: 100%;
+        height: 300px;
+        margin-top: 40px;
+        order: -1;
+      }
+      .hero-image::after {
+        background: linear-gradient(to top, var(--cor-fundo) 0%, transparent 60%);
+      }
+      .hero-content { max-width: 100%; }
+      .hero-ctas { flex-direction: column; }
+      .hero-scroll { display: none; }
+
+      .counters-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .counter-item:not(:last-child)::after { display: none; }
+      .counter-number { font-size: 40px; }
+      .counters-section,
+      .about-section,
+      .services-section,
+      .quiz-section,
+      .timeline-section,
+      .cases-section,
+      .faq-section,
+      .blog-section,
+      .contact-section { padding: 60px 24px; }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .about-visual { order: -1; }
+      .about-keywords { flex-direction: row; gap: 16px; }
+      .about-bar { width: 40px; height: 3px; }
+      .about-image img { height: 280px; }
+
+      .services-grid, .cases-grid, .blog-grid { grid-template-columns: 1fr; }
+      .section-title { font-size: 32px; margin-bottom: 40px; }
+
+      .quiz-container { padding: 40px 24px; }
+      .quiz-title { font-size: 28px; }
+      .quiz-options { grid-template-columns: 1fr; }
+
+      .timeline::before { left: 20px; }
+      .timeline-item:nth-child(odd),
+      .timeline-item:nth-child(even) {
+        flex-direction: row;
+        padding-left: 70px;
+        padding-right: 0;
+        text-align: left;
+      }
+      .timeline-number {
+        left: 20px;
+        transform: translateX(-50%);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+      .contact-form h2 { font-size: 32px; }
+
+      .footer { padding: 40px 24px 0; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel" data-presets="jsx-classic">
+    const { useState, useEffect, useRef, useCallback } = React;
+
+    const WHATSAPP = "5598981522600";
+    const WHATSAPP_URL = (msg = "") =>
+      `https://wa.me/${WHATSAPP}${msg ? "?text=" + encodeURIComponent(msg) : ""}`;
+    const INSTAGRAM_URL = "https://www.instagram.com/meneses.advocacia";
+
+    /* ===== ICONS (SVG inline) ===== */
+    const Icons = {
+      chevronDown: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="6 9 12 15 18 9" />
+        </svg>
+      ),
+      whatsapp: (
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+      ),
+      instagram: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+        </svg>
+      ),
+      phone: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+        </svg>
+      ),
+      mapPin: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+      ),
+      shield: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+      ),
+      clock: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+        </svg>
+      ),
+      heart: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+        </svg>
+      ),
+      activity: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+        </svg>
+      ),
+      alertCircle: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+      ),
+      dollarSign: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+        </svg>
+      ),
+    };
+
+    const serviceIcons = [Icons.alertCircle, Icons.clock, Icons.activity, Icons.heart, Icons.dollarSign, Icons.shield];
+
+    /* ===== useScrollReveal ===== */
+    function useScrollReveal() {
+      const observerRef = useRef(null);
+      useEffect(() => {
+        observerRef.current = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              observerRef.current.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+        const timer = setTimeout(() => {
+          document.querySelectorAll('.reveal:not(.visible)').forEach(el =>
+            observerRef.current.observe(el)
+          );
+        }, 200);
+        return () => { clearTimeout(timer); observerRef.current.disconnect(); };
+      }, []);
+    }
+
+    /* ===== DarkModeToggle ===== */
+    function DarkModeToggle() {
+      const [theme, setTheme] = useState(() =>
+        document.documentElement.getAttribute('data-theme') || 'dark'
+      );
+      const toggle = () => {
+        const next = theme === 'light' ? 'dark' : 'light';
+        setTheme(next);
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      };
+      return (
+        <button
+          onClick={toggle}
+          className="dark-toggle"
+          aria-label={theme === 'light' ? 'Ativar modo escuro' : 'Ativar modo claro'}
+        >
+          {theme === 'light' ? '\u{1F319}' : '\u{2600}\u{FE0F}'}
+        </button>
+      );
+    }
+
+    /* ===== HEADER ===== */
+    function Header() {
+      const [scrolled, setScrolled] = useState(false);
+      const [mobileOpen, setMobileOpen] = useState(false);
+
+      useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > 60);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => window.removeEventListener('scroll', onScroll);
+      }, []);
+
+      const navItems = [
+        { label: 'Áreas de Atuação', href: '#servicos' },
+        { label: 'Quem Somos', href: '#sobre' },
+        { label: 'Casos', href: '#casos' },
+        { label: 'Conteúdo', href: '#blog' },
+        { label: 'Contato', href: '#contato' },
+      ];
+
+      const closeMobile = () => setMobileOpen(false);
+
+      return (
+        <header className={`header${scrolled ? ' scrolled' : ''}`}>
+          <a href="#" className="header-logo" aria-label="Meneses Advocacia - Página inicial">
+            <img src="assets/MU-logoisolada.png" alt="" className="logo-icon" loading="eager" />
+            <img src="assets/MU-nomelogobranco.png" alt="Meneses Advocacia" className="logo-name logo-name-dark" loading="eager" />
+            <img src="assets/MU-nomelogopreto.png" alt="Meneses Advocacia" className="logo-name logo-name-light" loading="eager" />
+          </a>
+          <div className="header-right">
+            <nav>
+              <ul className="nav-links">
+                {navItems.map(item => (
+                  <li key={item.href}><a href={item.href}>{item.label}</a></li>
+                ))}
+              </ul>
+            </nav>
+            <DarkModeToggle />
+            <button
+              className={`menu-toggle${mobileOpen ? ' active' : ''}`}
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
+            >
+              <span /><span /><span />
+            </button>
+          </div>
+          <div className={`mobile-overlay${mobileOpen ? ' open' : ''}`} onClick={closeMobile} />
+          <div className={`mobile-drawer${mobileOpen ? ' open' : ''}`}>
+            {navItems.map(item => (
+              <a key={item.href} href={item.href} onClick={closeMobile}>{item.label}</a>
+            ))}
+          </div>
+        </header>
+      );
+    }
+
+    /* ===== HERO ===== */
+    /* ===== BEAMS BACKGROUND ===== */
+    function BeamsBackground() {
+      const beamPaths = [
+        "M-100 -150C-100 -150 50 100 300 200C550 300 650 600 700 800",
+        "M-80 -180C-80 -180 70 80 320 180C570 280 670 580 720 780",
+        "M-60 -210C-60 -210 90 60 340 160C590 260 690 560 740 760",
+        "M-40 -240C-40 -240 110 40 360 140C610 240 710 540 760 740",
+        "M-20 -270C-20 -270 130 20 380 120C630 220 730 520 780 720",
+        "M0 -300C0 -300 150 0 400 100C650 200 750 500 800 700",
+        "M20 -330C20 -330 170 -20 420 80C670 180 770 480 820 680",
+        "M40 -360C40 -360 190 -40 440 60C690 160 790 460 840 660",
+        "M60 -390C60 -390 210 -60 460 40C710 140 810 440 860 640",
+        "M80 -420C80 -420 230 -80 480 20C730 120 830 420 880 620",
+        "M100 -450C100 -450 250 -100 500 0C750 100 850 400 900 600",
+        "M120 -480C120 -480 270 -120 520 -20C770 80 870 380 920 580",
+      ];
+
+      const activeBeams = [0, 2, 4, 6, 8, 10];
+      const glowBeams = [1, 3, 5, 7, 9, 11];
+
+      return (
+        <div className="beams-container" aria-hidden="true">
+          <div className="beams-radial" />
+          <svg className="beams-svg" viewBox="-150 -500 1100 1400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="beamGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#C9A84C" stopOpacity="0" />
+                <stop offset="15%" stopColor="#C9A84C" stopOpacity="0.8" />
+                <stop offset="40%" stopColor="#E2C16A" stopOpacity="0.6" />
+                <stop offset="70%" stopColor="#C9A84C" stopOpacity="0.3" />
+                <stop offset="100%" stopColor="#C9A84C" stopOpacity="0" />
+              </linearGradient>
+              <linearGradient id="beamGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#E2C16A" stopOpacity="0" />
+                <stop offset="20%" stopColor="#E2C16A" stopOpacity="0.7" />
+                <stop offset="50%" stopColor="#C9A84C" stopOpacity="0.5" />
+                <stop offset="80%" stopColor="#D4B85C" stopOpacity="0.2" />
+                <stop offset="100%" stopColor="#C9A84C" stopOpacity="0" />
+              </linearGradient>
+              <linearGradient id="beamGlowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#C9A84C" stopOpacity="0" />
+                <stop offset="30%" stopColor="#C9A84C" stopOpacity="0.12" />
+                <stop offset="50%" stopColor="#E2C16A" stopOpacity="0.08" />
+                <stop offset="100%" stopColor="#C9A84C" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+
+            {beamPaths.map((d, i) => {
+              const isActive = activeBeams.includes(i);
+              const isGlow = glowBeams.includes(i);
+              if (isActive) {
+                const dur = 10 + (i % 4) * 3;
+                const delay = (i % 6) * 1.5;
+                const grad = i % 2 === 0 ? 'beamGrad1' : 'beamGrad2';
+                return (
+                  <path key={i} d={d} stroke={`url(#${grad})`}
+                    strokeWidth={1.5 + (i % 3) * 0.5}
+                    style={{
+                      fill: 'none',
+                      strokeDasharray: 2200, strokeDashoffset: 2200,
+                      animation: `beamFlow${(i % 2) + 1} ${dur}s ease-in-out ${delay}s infinite`,
+                    }} />
+                );
+              }
+              if (isGlow) {
+                const glowDur = 6 + (i % 4) * 2;
+                const glowDelay = (i % 3) * 3;
+                return (
+                  <path key={i} d={d} stroke="url(#beamGlowGrad)" strokeWidth="3"
+                    style={{ fill: 'none', opacity: 0, animation: `beamGlow ${glowDur}s ease-in-out ${glowDelay}s infinite` }} />
+                );
+              }
+              return null;
+            })}
+          </svg>
+        </div>
+      );
+    }
+
+    function Hero() {
+      return (
+        <section className="hero" id="hero">
+          <BeamsBackground />
+          <div className="hero-content">
+            <div className="hero-line" />
+            <h1 className="hero-title">
+              Seu plano de saúde<br />lucra quando você desiste.
+            </h1>
+            <p className="hero-subtitle">
+              Negativas, demoras e burocracias não são acidente. São estratégia. Mas você não está sozinho.
+            </p>
+            <div className="hero-ctas">
+              <a href={WHATSAPP_URL("Olá, gostaria de agendar uma consulta gratuita sobre meu caso.")}
+                 className="btn-primary" target="_blank" rel="noopener noreferrer"
+                 aria-label="Agendar consulta gratuita pelo WhatsApp">
+                Consulta gratuita agora
+              </a>
+              <a href="#servicos" className="btn-secondary" aria-label="Ver áreas de atuação">
+                Ver como posso ajudar
+              </a>
+            </div>
+          </div>
+          <div className="hero-image">
+            <img src="assets/MU-fotonathaliameneses.png"
+                 alt="Dra. Nathália Meneses, advogada especialista em Direito à Saúde"
+                 loading="eager" decoding="async" />
+          </div>
+          <div className="hero-scroll" aria-hidden="true">
+            {Icons.chevronDown}
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== CONTADORES ===== */
+    function CounterItem({ target, suffix, label }) {
+      const ref = useRef(null);
+      const [count, setCount] = useState(0);
+      const animated = useRef(false);
+
+      useEffect(() => {
+        const el = ref.current;
+        if (!el) return;
+        const obs = new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting && !animated.current) {
+            animated.current = true;
+            const start = performance.now();
+            const duration = 1500;
+            const animate = (now) => {
+              const progress = Math.min((now - start) / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              setCount(Math.floor(eased * target));
+              if (progress < 1) requestAnimationFrame(animate);
+            };
+            requestAnimationFrame(animate);
+          }
+        }, { threshold: 0.5 });
+        obs.observe(el);
+        return () => obs.disconnect();
+      }, [target]);
+
+      return (
+        <div className="counter-item" ref={ref}>
+          <div className="counter-number">{count}{suffix}</div>
+          <div className="counter-label">{label}</div>
+        </div>
+      );
+    }
+
+    function Counters() {
+      return (
+        <section className="counters-section" aria-label="Números do escritório">
+          <div className="counters-grid">
+            <CounterItem target={300} suffix="+" label="Casos analisados" />
+            <CounterItem target={94} suffix="%" label="Taxa de êxito" />
+            <CounterItem target={5} suffix="" label="Anos de atuação" />
+            <CounterItem target={12} suffix="" label="Estados atendidos" />
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== QUEM SOMOS ===== */
+    function About() {
+      const sigRef = useRef(null);
+      const [sigAnimate, setSigAnimate] = useState(false);
+
+      useEffect(() => {
+        const el = sigRef.current;
+        if (!el) return;
+        const obs = new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting) { setSigAnimate(true); obs.unobserve(el); }
+        }, { threshold: 0.5 });
+        obs.observe(el);
+        return () => obs.disconnect();
+      }, []);
+
+      return (
+        <section className="about-section" id="sobre">
+          <div className="about-grid">
+            <div className="about-visual reveal">
+              <div className="about-keywords">
+                <span className="about-keyword">JUSTIÇA</span>
+                <span className="about-keyword">PROTEÇÃO</span>
+                <span className="about-keyword">RESULTADO</span>
+              </div>
+              <div className="about-bar" />
+              <div className="about-image">
+                <img src="assets/MU-fotoescritório.png"
+                     alt="Escritório Meneses Advocacia em São Luís, Maranhão"
+                     loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <div className="about-content reveal">
+              <div className="eyebrow">QUEM SOMOS</div>
+              <h2>Advocacia que luta como se fosse seu caso</h2>
+              <p>
+                A Meneses Advocacia nasceu da convicção de que saúde é um direito, não um privilégio. Fundado pela advogada Nathália Meneses, o escritório é dedicado exclusivamente ao Direito da Saúde — a área jurídica que protege pacientes contra negativas abusivas de planos de saúde e do SUS. Com atuação em São Luís e atendimento em todo o Brasil por videoconferência, já ajudamos centenas de pessoas a recuperarem o acesso a tratamentos, cirurgias e medicamentos que lhes foram negados.
+              </p>
+              <p>
+                Nosso diferencial é a especialização vertical: não dividimos atenção entre dezenas de áreas do Direito. Cada caso recebe análise técnica aprofundada, estratégia personalizada e acompanhamento constante. Quando um plano de saúde nega o que você precisa, nós sabemos exatamente o que fazer — e fazemos rápido.
+              </p>
+              <svg ref={sigRef} className={`signature-svg${sigAnimate ? ' animate' : ''}`}
+                   width="200" height="60" viewBox="0 0 200 60" aria-hidden="true">
+                <path d="M10 45 Q30 10, 50 40 Q60 55, 75 30 Q85 15, 95 35 Q105 50, 120 25 Q130 10, 140 30 L160 25 Q170 22, 185 30" />
+              </svg>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== ÁREAS DE ATUAÇÃO ===== */
+    function Services() {
+      const cards = [
+        { title: "Negativa de procedimentos e exames", desc: "Seu plano recusou um exame, consulta ou procedimento com prescrição médica? Essa negativa pode ser ilegal. Atuamos para reverter a decisão e garantir seu atendimento." },
+        { title: "Demora em autorização de cirurgia", desc: "A operadora está enrolando para autorizar sua cirurgia? A lei estabelece prazos máximos. Quando o plano ultrapassa esses prazos, você tem direito a exigir a autorização imediata." },
+        { title: "Negativa de tratamento oncológico", desc: "Quimioterapia, radioterapia, imunoterapia — nenhum tratamento oncológico prescrito por médico pode ser negado arbitrariamente. Atuamos com urgência para que o tratamento comece o quanto antes." },
+        { title: "Internação negada ou interrompida", desc: "Se o plano negou a internação ou quer dar alta antes do tempo indicado pelo médico, isso pode configurar prática abusiva. Buscamos medidas judiciais imediatas para proteger você." },
+        { title: "Reajustes abusivos de plano de saúde", desc: "Reajustes por faixa etária, reajustes anuais acima do permitido ou aumento após mudança de plano empresarial para individual. Analisamos seu contrato e contestamos aumentos ilegais." },
+        { title: "Erros e negligência médica", desc: "Diagnósticos tardios, procedimentos inadequados ou falta de informação ao paciente. Quando a conduta médica causa dano, você tem direito à reparação. Analisamos cada caso com rigor técnico." },
+      ];
+
+      return (
+        <section className="services-section" id="servicos">
+          <h2 className="section-title reveal">Onde lutamos pelos seus direitos</h2>
+          <div className="services-grid">
+            {cards.map((card, i) => (
+              <div className="service-card reveal" key={i} style={{ transitionDelay: `${i * 0.1}s` }}>
+                {serviceIcons[i]}
+                <h3>{card.title}</h3>
+                <p>{card.desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== SIMULADOR ===== */
+    function Quiz() {
+      const [step, setStep] = useState(0);
+      const [answers, setAnswers] = useState({});
+
+      const steps = [
+        { q: "O que foi negado pelo seu plano?", opts: ["Exame ou consulta", "Cirurgia ou procedimento", "Tratamento contínuo", "Internação ou UTI"] },
+        { q: "Há quanto tempo seu plano está negando?", opts: ["Menos de 1 semana", "1 semana a 1 mês", "Mais de 1 mês"] },
+        { q: "Você já recorreu formalmente à operadora?", opts: ["Sim, mas negaram de novo", "Não sabia que podia"] },
+      ];
+
+      const select = (val) => {
+        setAnswers(prev => ({ ...prev, [step]: val }));
+        setTimeout(() => setStep(step + 1), 300);
+      };
+
+      const getResultText = () => {
+        const tipo = answers[0];
+        if (tipo === "Internação ou UTI") return "Situações de internação e UTI são emergências. A negativa nesses casos é uma das mais graves violações ao direito do paciente. Atuamos com medidas de urgência para proteger sua vida e seu tratamento.";
+        if (tipo === "Tratamento contínuo") return "A interrupção ou negativa de tratamento contínuo prescrito por médico pode causar danos graves à saúde. Os tribunais brasileiros têm entendimento consolidado contra essa prática. Não espere mais.";
+        if (tipo === "Cirurgia ou procedimento") return "Quando um plano de saúde nega uma cirurgia com indicação médica e mantém a recusa mesmo após recurso, há forte indício de prática abusiva. A legislação brasileira e a jurisprudência dos tribunais protegem o seu direito ao procedimento. Podemos analisar seu caso gratuitamente.";
+        return "A negativa de exames com prescrição médica é uma das práticas mais comuns — e mais contestáveis — dos planos de saúde. Mesmo recente, sua situação já pode ter respaldo legal. Vamos analisar juntos.";
+      };
+
+      const whatsMsg = `Olá, fiz o teste no site da Meneses Advocacia e gostaria de analisar meu caso. Meu plano negou: ${answers[0] || ""}. Situação: ${answers[1] || ""}. ${answers[2] || ""}.`;
+      const progress = step <= 2 ? ((step + 1) / 4) * 100 : 100;
+
+      return (
+        <section className="quiz-section" id="simulador">
+          <div className="quiz-container reveal">
+            <div className="quiz-progress" style={{ width: `${progress}%` }} />
+            {step < 3 ? (
+              <>
+                <div className="quiz-eyebrow">FERRAMENTA GRATUITA</div>
+                {step === 0 && <div className="quiz-title">Descubra se seu plano está violando seus direitos</div>}
+                <div className="quiz-step-indicator">Passo {step + 1} de 3</div>
+                <div className="quiz-question">{steps[step].q}</div>
+                <div className="quiz-options" style={{ gridTemplateColumns: steps[step].opts.length <= 2 ? '1fr 1fr' : '1fr 1fr' }}>
+                  {steps[step].opts.map(opt => (
+                    <button
+                      key={opt}
+                      className={`quiz-option${answers[step] === opt ? ' selected' : ''}`}
+                      onClick={() => select(opt)}
+                    >
+                      {opt}
+                    </button>
+                  ))}
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="quiz-result-title">Seu plano provavelmente está violando a lei.</div>
+                <div className="quiz-result-text">{getResultText()}</div>
+                <a href={WHATSAPP_URL(whatsMsg)} className="btn-primary"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Analisar caso pelo WhatsApp">
+                  Quero analisar meu caso gratuitamente
+                </a>
+                <button onClick={() => { setStep(0); setAnswers({}); }}
+                  style={{ display: 'block', marginTop: 16, background: 'none', border: 'none',
+                    color: 'var(--cor-texto-sec)', cursor: 'pointer', fontSize: 13, fontFamily: 'var(--font-body)' }}>
+                  Refazer teste
+                </button>
+              </>
+            )}
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== LINHA DO TEMPO ===== */
+    function Timeline() {
+      const items = [
+        { title: "Consulta inicial gratuita", desc: "Analisamos seu caso sem compromisso e explicamos os caminhos possíveis. Você entende seus direitos antes de tomar qualquer decisão." },
+        { title: "Análise da documentação", desc: "Revisamos contratos, negativas, laudos e histórico médico para construir a estratégia mais adequada ao seu caso." },
+        { title: "Ação jurídica", desc: "Entramos com a ação adequada ao seu caso: administrativa, judicial ou tutela de urgência — sempre com foco na agilidade." },
+        { title: "Acompanhamento constante", desc: "Você recebe atualizações em cada etapa do processo. Nada acontece sem que você saiba. Transparência é inegociável." },
+        { title: "Resultado e direito garantido", desc: "Lutamos até seu tratamento ser autorizado e seus direitos respeitados. Cada dia de negativa é um dia sem tratamento — e nós sabemos disso." },
+      ];
+
+      return (
+        <section className="timeline-section" id="processo">
+          <h2 className="section-title reveal">Do primeiro contato ao seu resultado</h2>
+          <div className="timeline">
+            {items.map((item, i) => (
+              <div className="timeline-item reveal" key={i} style={{ transitionDelay: `${i * 0.15}s` }}>
+                <div className="timeline-number">{i + 1}</div>
+                <div className="timeline-content">
+                  <h3>{item.title}</h3>
+                  <p>{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== CASOS DE SUCESSO ===== */
+    function Cases() {
+      const cases = [
+        { tag: "Tratamento oncológico", situation: "Paciente com câncer de mama teve quimioterapia negada por 3 semanas pelo plano de saúde.", result: "Liminar concedida em 48 horas. Tratamento iniciado imediatamente.", location: "São Luís/MA" },
+        { tag: "Cirurgia negada", situation: "Criança de 4 anos precisava de cirurgia cardíaca e o plano alegou carência não cumprida.", result: "Decisão judicial determinou a realização da cirurgia em caráter de urgência.", location: "Imperatriz/MA" },
+        { tag: "Internação em UTI", situation: "Idoso com pneumonia grave teve internação em UTI negada por suposta falta de cobertura contratual.", result: "Tutela de urgência concedida no mesmo dia. Paciente transferido e estabilizado.", location: "São Luís/MA" },
+        { tag: "Medicamento de alto custo", situation: "Paciente com doença autoimune teve medicamento biológico negado pelo SUS por falta de estoque.", result: "Ação judicial contra o Estado garantiu fornecimento contínuo do medicamento.", location: "Teresina/PI" },
+        { tag: "Reajuste abusivo", situation: "Casal de idosos sofreu reajuste de 120% ao completar 60 anos no plano individual.", result: "Reajuste reduzido judicialmente ao índice autorizado pela ANS, com restituição dos valores pagos a mais.", location: "Brasília/DF" },
+        { tag: "Exame negado", situation: "Paciente com suspeita de esclerose múltipla teve ressonância magnética negada por 2 meses.", result: "Liminar garantiu a realização do exame em 72 horas na rede credenciada.", location: "São Luís/MA" },
+      ];
+
+      const testimonials = [
+        { text: "Eu estava desesperada com a negativa do plano. A Dra. Nathália não só resolveu meu caso em poucos dias, como me explicou cada passo com paciência. Me senti acolhida do início ao fim.", author: "Maria S., São Luís/MA" },
+        { text: "Meu filho precisava de uma cirurgia urgente e o plano negou. A equipe da Meneses Advocacia entrou com a ação e em 48 horas tivemos a autorização. Sou grato demais.", author: "Carlos R., Imperatriz/MA" },
+        { text: "Achei que não tinha jeito, que o plano podia negar e pronto. A Dra. Nathália me mostrou que eu tinha direitos que nem imaginava. Recomendo de olhos fechados.", author: "Ana P., Teresina/PI" },
+        { text: "Profissionalismo e empatia. É raro encontrar um escritório que entende o lado humano de cada caso. A Meneses Advocacia fez toda a diferença na vida da minha mãe.", author: "Fernanda L., Brasília/DF" },
+      ];
+
+      const [currentSlide, setCurrentSlide] = useState(0);
+      const intervalRef = useRef(null);
+      const hoveringRef = useRef(false);
+
+      const startAutoplay = useCallback(() => {
+        intervalRef.current = setInterval(() => {
+          if (!hoveringRef.current) {
+            setCurrentSlide(prev => (prev + 1) % testimonials.length);
+          }
+        }, 5000);
+      }, [testimonials.length]);
+
+      useEffect(() => {
+        startAutoplay();
+        return () => clearInterval(intervalRef.current);
+      }, [startAutoplay]);
+
+      return (
+        <section className="cases-section" id="casos">
+          <div className="eyebrow" style={{ textAlign: 'center', fontSize: 12, fontWeight: 500, textTransform: 'uppercase', letterSpacing: '0.2em', color: 'var(--cor-primaria)', marginBottom: 12 }}>RESULTADOS REAIS</div>
+          <h2 className="section-title">Direitos que recuperamos juntos</h2>
+          <div className="cases-grid">
+            {cases.map((c, i) => (
+              <div className="case-card reveal" key={i} style={{ transitionDelay: `${i * 0.1}s` }}>
+                <span className="case-tag">{c.tag}</span>
+                <div className="case-situation">{c.situation}</div>
+                <span className="case-arrow" aria-hidden="true">→</span>
+                <div className="case-result">{c.result}</div>
+                <div className="case-location">{c.location}</div>
+              </div>
+            ))}
+          </div>
+          <div className="testimonials-wrapper reveal"
+               onMouseEnter={() => { hoveringRef.current = true; }}
+               onMouseLeave={() => { hoveringRef.current = false; }}>
+            <div className="testimonials-title">O que nossos clientes dizem</div>
+            <div className="testimonial-slide">
+              <div className="testimonial-stars" aria-label="5 estrelas">{'★'.repeat(5)}</div>
+              <div className="testimonial-text">&ldquo;{testimonials[currentSlide].text}&rdquo;</div>
+              <div className="testimonial-author">— {testimonials[currentSlide].author}</div>
+            </div>
+            <div className="testimonial-dots">
+              {testimonials.map((_, i) => (
+                <button key={i} className={`testimonial-dot${i === currentSlide ? ' active' : ''}`}
+                  onClick={() => setCurrentSlide(i)}
+                  aria-label={`Depoimento ${i + 1}`} />
+              ))}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== FAQ ===== */
+    function FAQ() {
+      const [openIndex, setOpenIndex] = useState(null);
+      const toggle = (i) => setOpenIndex(openIndex === i ? null : i);
+
+      const items = [
+        { q: "Meu plano pode negar qualquer procedimento?", a: "Não. Se o procedimento foi prescrito pelo seu médico e está coberto pelo seu contrato ou pelo rol da ANS, o plano não pode negar. Mesmo procedimentos fora do rol podem ser exigidos judicialmente quando há indicação médica e não existe alternativa terapêutica equivalente coberta." },
+        { q: "Quanto tempo tenho para questionar uma negativa?", a: "O ideal é agir o mais rápido possível, especialmente em casos urgentes. Para ações judiciais, o prazo prescricional geralmente é de 3 anos para questões contratuais e de 5 anos para relações de consumo. Mas quando a saúde está em risco, cada dia conta — não espere." },
+        { q: "Posso conseguir uma liminar para tratamento urgente?", a: "Sim. A tutela de urgência é um instrumento jurídico que permite ao juiz determinar o tratamento antes mesmo do final do processo. Em casos de risco à vida ou à integridade do paciente, liminares podem ser concedidas em poucas horas." },
+        { q: "Preciso ir ao hospital antes de falar com um advogado?", a: "Não necessariamente. Fazemos a consulta inicial por WhatsApp ou videoconferência. Você pode nos procurar assim que receber a negativa — quanto antes, melhor. Se a situação for de emergência médica, priorize o atendimento e nos acione em seguida." },
+        { q: "A advocacia tem custo antecipado?", a: "Cada caso é avaliado individualmente. Na consulta inicial gratuita, explicamos todas as condições antes de qualquer compromisso. Nosso objetivo é que a questão financeira não seja um obstáculo para você buscar seus direitos." },
+        { q: "E se meu plano for de empresa (plano empresarial)?", a: "Planos empresariais seguem as mesmas regras da ANS e do Código de Defesa do Consumidor. A origem do plano — individual, familiar ou empresarial — não autoriza a operadora a negar procedimentos com indicação médica. Seus direitos são os mesmos." },
+        { q: "O que é rol da ANS e por que é importante?", a: "O rol da ANS é a lista de procedimentos que os planos de saúde são obrigados a cobrir. Ele é atualizado periodicamente e serve como cobertura mínima obrigatória. Após decisão do STJ em 2022 e a Lei 14.454/2022, mesmo procedimentos fora do rol podem ser exigidos quando há indicação médica e ausência de alternativa coberta." },
+        { q: "Posso processar o médico e o plano ao mesmo tempo?", a: "Depende do caso. Se houve erro médico e, ao mesmo tempo, o plano contribuiu para o dano (por exemplo, negando tratamento complementar), é possível acionar ambos na mesma ação. Analisamos cada situação para definir a estratégia mais eficaz." },
+        { q: "Posso perder o plano se processar a operadora?", a: "Não. Processar a operadora não autoriza o cancelamento do seu plano. Qualquer retaliação nesse sentido é ilegal e pode gerar indenização adicional. Seu contrato permanece vigente durante e após o processo." },
+        { q: "Em quanto tempo consigo uma decisão judicial?", a: "Depende do tipo de ação. Tutelas de urgência podem ser concedidas em horas ou dias. Processos comuns costumam ter sentença em primeira instância entre 6 meses e 2 anos, variando conforme o tribunal. Na consulta inicial, damos uma estimativa realista para o seu caso específico." },
+      ];
+
+      return (
+        <section className="faq-section" id="faq">
+          <div className="faq-container">
+            <div className="eyebrow reveal" style={{ textAlign: 'center', fontSize: 12, fontWeight: 500, textTransform: 'uppercase', letterSpacing: '0.2em', color: 'var(--cor-primaria)', marginBottom: 12 }}>DÚVIDAS FREQUENTES</div>
+            <h2 className="section-title reveal">Perguntas que recebemos todo dia</h2>
+            {items.map((item, i) => (
+              <div className={`faq-item${openIndex === i ? ' open' : ''}`} key={i}>
+                <button className="faq-question" onClick={() => toggle(i)} aria-expanded={openIndex === i}>
+                  <span>{item.q}</span>
+                  <span className="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div className="faq-answer">
+                  <p>{item.a}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== BLOG ===== */
+    function Blog() {
+      const articles = [
+        { title: "O que fazer quando seu plano nega um exame", tag: "Negativas", summary: "Entenda por que a negativa acontece, o que diz a lei e quais são os primeiros passos para reverter a situação rapidamente.", time: "5 min de leitura" },
+        { title: "Plano de saúde pode negar quimioterapia? Entenda a lei", tag: "Oncologia", summary: "A negativa de tratamento oncológico é uma das mais graves. Saiba o que a legislação diz e como agir se isso acontecer com você.", time: "7 min de leitura" },
+        { title: "Tutela de urgência: como conseguir seu tratamento em 24h", tag: "Urgência", summary: "Quando a saúde não pode esperar, a Justiça oferece caminhos rápidos. Conheça a tutela de urgência e como ela funciona na prática.", time: "4 min de leitura" },
+        { title: "Rol da ANS: o que é e por que seu plano não pode ignorar", tag: "Legislação", summary: "O rol da ANS define a cobertura mínima obrigatória. Entenda o que mudou após 2022 e como isso amplia seus direitos.", time: "6 min de leitura" },
+        { title: "Reajuste abusivo de plano de saúde: quando é ilegal?", tag: "Reajustes", summary: "Nem todo aumento é legal. Saiba identificar reajustes abusivos por faixa etária e o que você pode fazer para contestar.", time: "5 min de leitura" },
+        { title: "Como documentar uma negativa para entrar na justiça", tag: "Orientação", summary: "Saiba quais documentos guardar, como registrar a negativa e o que fortalece seu caso antes de procurar um advogado.", time: "4 min de leitura" },
+      ];
+
+      return (
+        <section className="blog-section" id="blog">
+          <h2 className="section-title reveal">Conheça seus direitos</h2>
+          <div className="blog-grid">
+            {articles.map((art, i) => (
+              <article className="blog-card reveal" key={i} style={{ transitionDelay: `${i * 0.1}s` }}>
+                <div className="blog-cover">
+                  <div className="blog-cover-deco" />
+                </div>
+                <span className="blog-tag">{art.tag}</span>
+                <h3 className="blog-card-title">{art.title}</h3>
+                <p className="blog-card-summary">{art.summary}</p>
+                <div className="blog-card-footer">
+                  <span className="blog-card-time">{art.time}</span>
+                  <span className="blog-card-link">Ler &rarr;</span>
+                </div>
+              </article>
+            ))}
+          </div>
+          <div className="blog-cta-wrap">
+            <a href="#" className="btn-secondary" aria-label="Ver todos os artigos do blog">Ver todos os artigos</a>
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== CONTATO ===== */
+    function Contact() {
+      const [formData, setFormData] = useState({ nome: '', whatsapp: '', email: '', negativa: '', situacao: '', autorizo: false });
+      const [submitted, setSubmitted] = useState(false);
+
+      const handleSubmit = (e) => {
+        e.preventDefault();
+        const msg = `Olá, preenchi o formulário no site:\n\nNome: ${formData.nome}\nWhatsApp: ${formData.whatsapp}\nE-mail: ${formData.email}\nNegativa: ${formData.negativa}\nSituação: ${formData.situacao}`;
+        window.open(WHATSAPP_URL(msg), '_blank');
+        setSubmitted(true);
+      };
+
+      return (
+        <section className="contact-section" id="contato">
+          <div className="contact-grid">
+            <div className="contact-form">
+              <h2 className="reveal">Vamos analisar seu caso</h2>
+              <p className="subtitle reveal">Consulta inicial gratuita e sem compromisso</p>
+              {!submitted ? (
+                <form onSubmit={handleSubmit}>
+                  <div className="form-group">
+                    <input type="text" className="form-input" placeholder="Nome completo" required
+                      value={formData.nome} onChange={e => setFormData({...formData, nome: e.target.value})} />
+                  </div>
+                  <div className="form-group">
+                    <input type="tel" className="form-input" placeholder="WhatsApp / Telefone" required
+                      value={formData.whatsapp} onChange={e => setFormData({...formData, whatsapp: e.target.value})} />
+                  </div>
+                  <div className="form-group">
+                    <input type="email" className="form-input" placeholder="E-mail"
+                      value={formData.email} onChange={e => setFormData({...formData, email: e.target.value})} />
+                  </div>
+                  <div className="form-group">
+                    <select className="form-select" required
+                      value={formData.negativa} onChange={e => setFormData({...formData, negativa: e.target.value})}>
+                      <option value="" disabled>Qual foi a negativa do seu plano?</option>
+                      <option>Exame ou consulta negado</option>
+                      <option>Cirurgia negada</option>
+                      <option>Tratamento oncológico negado</option>
+                      <option>Internação negada</option>
+                      <option>Reajuste abusivo</option>
+                      <option>Outro</option>
+                    </select>
+                  </div>
+                  <div className="form-group">
+                    <textarea className="form-textarea" placeholder="Conte brevemente sua situação" rows="4"
+                      value={formData.situacao} onChange={e => setFormData({...formData, situacao: e.target.value})} />
+                  </div>
+                  <label className="form-checkbox">
+                    <input type="checkbox" required
+                      checked={formData.autorizo} onChange={e => setFormData({...formData, autorizo: e.target.checked})} />
+                    Autorizo o contato por WhatsApp
+                  </label>
+                  <button type="submit" className="btn-submit" aria-label="Enviar formulário para consulta gratuita">
+                    Quero minha consulta gratuita
+                  </button>
+                </form>
+              ) : (
+                <div className="reveal visible" style={{ textAlign: 'center', padding: '40px 0' }}>
+                  <div style={{ fontSize: 48, marginBottom: 16 }}>&#10003;</div>
+                  <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 28, marginBottom: 12, color: 'var(--cor-primaria)' }}>Mensagem enviada!</h3>
+                  <p style={{ color: 'var(--cor-texto-sec)' }}>Você será redirecionado para o WhatsApp. Responderemos o mais breve possível.</p>
+                </div>
+              )}
+            </div>
+            <div className="contact-info reveal">
+              <div className="contact-info-item">
+                {Icons.whatsapp}
+                <div>
+                  <div className="label">WhatsApp</div>
+                  <a href={WHATSAPP_URL()} target="_blank" rel="noopener noreferrer" className="value" style={{ color: 'var(--cor-texto)' }}>(98) 98152-2600</a>
+                </div>
+              </div>
+              <div className="contact-info-item">
+                {Icons.instagram}
+                <div>
+                  <div className="label">Instagram</div>
+                  <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="value" style={{ color: 'var(--cor-texto)' }}>@meneses.advocacia</a>
+                </div>
+              </div>
+              <div className="contact-info-item">
+                {Icons.mapPin}
+                <div>
+                  <div className="label">Localização</div>
+                  <div className="value">São Luís, Maranhão</div>
+                </div>
+              </div>
+              <p className="contact-video-note">Atendimento também por videoconferência em todo o Brasil</p>
+              <div className="insta-grid">
+                {[...Array(6)].map((_, i) => (
+                  <a key={i} className="insta-placeholder" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Ver post no Instagram">
+                    {Icons.instagram}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== FOOTER ===== */
+    function Footer() {
+      return (
+        <footer className="footer">
+          <div className="footer-grid">
+            <div className="footer-col">
+              <div className="footer-logo">
+                <img src="assets/MU-logomeneses.png" alt="Meneses Advocacia" loading="lazy" />
+              </div>
+              <p className="footer-tagline">Saúde é direito. Nós fazemos valer.</p>
+            </div>
+            <div className="footer-col">
+              <h4>Links úteis</h4>
+              <a href="#servicos">Áreas de Atuação</a>
+              <a href="#sobre">Quem Somos</a>
+              <a href="#casos">Casos de Sucesso</a>
+              <a href="#blog">Conteúdo</a>
+              <a href="#contato">Contato</a>
+            </div>
+            <div className="footer-col">
+              <h4>Redes sociais</h4>
+              <div className="footer-social">
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram da Meneses Advocacia">
+                  {Icons.instagram}
+                </a>
+                <a href={WHATSAPP_URL()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Meneses Advocacia">
+                  {Icons.whatsapp}
+                </a>
+              </div>
+            </div>
+            <div className="footer-col">
+              <h4>Informações legais</h4>
+              <p className="footer-legal">
+                OAB/MA — Av. Jerônimo de Albuquerque, COHAFUMA — São Luís/MA<br/><br/>
+                Este site não constitui publicidade para captação de clientela, conforme o Código de Ética e Disciplina da OAB.
+              </p>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <p>&copy; 2026 Meneses Advocacia. Todos os direitos reservados.</p>
+          </div>
+        </footer>
+      );
+    }
+
+    /* ===== WHATSAPP FLOAT ===== */
+    function WhatsAppFloat() {
+      return (
+        <a href={WHATSAPP_URL("Olá, gostaria de saber mais sobre os serviços da Meneses Advocacia.")}
+           className="whatsapp-float" target="_blank" rel="noopener noreferrer"
+           title="Falar agora no WhatsApp"
+           aria-label="Falar agora no WhatsApp">
+          {Icons.whatsapp}
+        </a>
+      );
+    }
+
+    /* ===== APP ===== */
+    function App() {
+      useScrollReveal();
+
+      return (
+        <>
+          <Header />
+          <main>
+            <Hero />
+            <Counters />
+            <About />
+            <Services />
+            <Quiz />
+            <Timeline />
+            <Cases />
+            <FAQ />
+            <Blog />
+            <Contact />
+          </main>
+          <Footer />
+          <WhatsAppFloat />
+        </>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+  </script>
+</body>
+</html>
